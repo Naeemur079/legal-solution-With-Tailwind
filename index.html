@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal Solution</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@200..800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind + DaisyUI -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@4.2.0/dist/full.css"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+
+  <style>
+    .font-poppins {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: "#da373d",
+            "btn-primary": "#B68C5A",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="font-poppins">
+ <header class="md:container mx-auto">
+  <!-- Navbar -->
+  <nav class="navbar bg-base-100 shadow-sm px-4 lg:px-0 justify-between relative flex items-center">
+    
+    <!-- Left: Logo -->
+    <div class="flex items-center gap-2">
+      <img src="images/logo.png" alt="Logo" class="h-10 w-auto">
+      <a class="font-bold text-2xl">Justice</a>
+    </div>
+
+    <!-- Center: Desktop Menu -->
+    <div class="hidden lg:flex flex-1 justify-center">
+      <ul class="menu menu-horizontal px-1 text-gray-700 font-medium">
+        <li><a>Home</a></li>
+        <li><a>Services <i class="fa-solid fa-chevron-right ml-1 text-gray-500"></i></a></li>
+        <li><a>Cases <i class="fa-solid fa-chevron-right ml-1 text-gray-500"></i></a></li>
+        <li><a>Blog <i class="fa-solid fa-chevron-right ml-1 text-gray-500"></i></a></li>
+        <li><a>Contact Us <i class="fa-solid fa-chevron-right ml-1 text-gray-500"></i></a></li>
+      </ul>
+    </div>
+
+    <!-- Right: Button -->
+    <div class="hidden lg:block">
+      <a class="btn bg-btn-primary text-white border-none hover:bg-[#a07a49]">Free Consultation</a>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div class="dropdown lg:hidden relative">
+      <label tabindex="0" class="btn btn-ghost">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </label>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box mt-3 w-52 p-2 shadow z-[9999]"
+      >
+        <li><a>Home</a></li>
+        <li><a>Services <i class="fa-solid fa-chevron-right"></i></a></li>
+        <li><a>Cases <i class="fa-solid fa-chevron-right"></i></a></li>
+        <li><a>Blog <i class="fa-solid fa-chevron-right"></i></a></li>
+        <li><a>Contact Us <i class="fa-solid fa-chevron-right"></i></a></li>
+        <li>
+          <a class="btn bg-btn-primary text-white border-none mt-2 w-full">
+            Free Consultation
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="px-4 md:px-8 lg:px-0">
+    <div
+      class="hero min-h-[80vh] md:min-h-screen bg-cover bg-center relative"
+      style="background-image: url('images/banner.png');"
+    >
+      <div class="hero-overlay bg-black/40"></div>
+      <div class="hero-content text-center text-white px-4">
+        <div class="max-w-lg md:max-w-xl">
+          <h1 class="mb-5 text-3xl md:text-4xl lg:text-5xl font-bold">
+            We Provide Effective Legal Solutions
+          </h1>
+          <p class="mb-5 text-sm md:text-base">
+            There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-3">
+            <button class="btn bg-white text-black w-full sm:w-auto px-6 py-2 rounded-lg">
+              Search your services
+            </button>
+            <button class="btn bg-btn-primary w-full sm:w-auto px-6 py-2 rounded-lg">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</header>
+
+  <!-- header closed -->
+   <Main>
+    <!-- The Legal Practice Area section --> 
+    <section class="max-w-7xl mx-auto px-4 py-20">
+  <!-- Section Header -->
+  <h3 class="text-center text-4xl sm:text-5xl font-serif mb-4">The Legal Practice Area</h3>
+  <p class="text-center text-sm sm:text-base text-gray-600 mb-12">
+    There are many variations of passages of Lorem Ipsum available, but the majority have <br>
+    suffered alteration in some form, by injected humour.
+  </p>
+
+  <!-- Card Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    
+    <!-- Card 1 -->
+    <div class="flex flex-col items-center text-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <img class="w-36 h-auto mb-4" src="images/business.png" alt="Business Law">
+      <h3 class="text-2xl sm:text-3xl font-serif mb-2">Business Law</h3>
+      <p class="text-sm sm:text-base mb-4 px-2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+      </p>
+      <div class="w-12 h-12 bg-btn-primary rounded-full flex items-center justify-center text-white text-xl hover:bg-orange-500 cursor-pointer">
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="flex flex-col items-center text-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <img class="w-36 h-auto mb-4" src="images/criminal.png" alt="Criminal Law">
+      <h3 class="text-2xl sm:text-3xl font-serif mb-2">Criminal Law</h3>
+      <p class="text-sm sm:text-base mb-4 px-2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+      </p>
+      <div class="w-12 h-12 bg-btn-primary rounded-full flex items-center justify-center text-white text-xl hover:bg-orange-500 cursor-pointer">
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="flex flex-col items-center text-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <img class="w-36 h-auto mb-4" src="images/child.png" alt="Child Support">
+      <h3 class="text-2xl sm:text-3xl font-serif mb-2">Child Support</h3>
+      <p class="text-sm sm:text-base mb-4 px-2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+      </p>
+      <div class="w-12 h-12 bg-btn-primary rounded-full flex items-center justify-center text-white text-xl hover:bg-orange-500 cursor-pointer">
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="flex flex-col items-center text-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <img class="w-36 h-auto mb-4" src="images/education.png" alt="Education Law">
+      <h3 class="text-2xl sm:text-3xl font-serif mb-2">Education Law</h3>
+      <p class="text-sm sm:text-base mb-4 px-2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+      </p>
+      <div class="w-12 h-12 bg-btn-primary rounded-full flex items-center justify-center text-white text-xl hover:bg-orange-500 cursor-pointer">
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="flex flex-col items-center text-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <img class="w-36 h-auto mb-4" src="images/divorce.png" alt="Divorce Law">
+      <h3 class="text-2xl sm:text-3xl font-serif mb-2">Divorce Law</h3>
+      <p class="text-sm sm:text-base mb-4 px-2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+      </p>
+      <div class="w-12 h-12 bg-btn-primary rounded-full flex items-center justify-center text-white text-xl hover:bg-orange-500 cursor-pointer">
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="flex flex-col items-center text-center bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <img class="w-36 h-auto mb-4" src="images/tax.png" alt="Tax Law">
+      <h3 class="text-2xl sm:text-3xl font-serif mb-2">Tax Law</h3>
+      <p class="text-sm sm:text-base mb-4 px-2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+      </p>
+      <div class="w-12 h-12 bg-btn-primary rounded-full flex items-center justify-center text-white text-xl hover:bg-orange-500 cursor-pointer">
+        <i class="fa-solid fa-arrow-right"></i>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+          <!-- The Legal Practice Area section  closed--> 
+<section class="px-4 sm:px-8 lg:px-24 py-16">
+  <!-- Section Header -->
+  <h2 class="text-center text-3xl sm:text-4xl md:text-5xl font-serif mb-4">
+    What Our Client Say
+  </h2>
+  <p class="text-center text-sm sm:text-base md:text-lg text-gray-600 px-2 sm:px-0">
+    There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+  </p>
+</section>
+
+
+<section 
+  class="relative px-4 sm:px-8 lg:px-24 py-16 md:py-24"
+  style="background-image: url('images/banner.png'); background-size: cover; background-position: center;"
+>
+  <div class="carousel w-full relative">
+
+    <!-- Slide 1 -->
+    <div id="slide1" class="carousel-item w-full flex flex-col items-center justify-center text-center min-h-[60vh] md:min-h-[70vh]">
+      <img src="images/user-1.png" class="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full object-cover mb-4 sm:mb-6" alt="User 1" />
+      <h1 class="text-white font-bold text-2xl sm:text-3xl md:text-4xl lg:text-6xl mb-1 sm:mb-2">Waled Hussein</h1>
+      <p class="text-gray-200 text-sm sm:text-base md:text-xl mb-2 sm:mb-4">UIX Designer</p>
+      <p class="text-gray-100 max-w-md sm:max-w-lg md:max-w-xl px-2 sm:px-4 md:px-0 text-sm sm:text-base md:text-lg">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      </p>
+      <!-- Navigation Arrows -->
+      <div class="absolute left-0 right-0 top-1/2 flex justify-between transform -translate-y-1/2 z-20 px-5">
+        <a href="#slide3" class="btn btn-circle bg-bike-primary text-white border-0 hover:bg-orange-500">❮</a>
+        <a href="#slide2" class="btn btn-circle bg-bike-primary text-white border-0 hover:bg-orange-500">❯</a>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div id="slide2" class="carousel-item w-full flex flex-col items-center justify-center text-center min-h-[60vh] md:min-h-[70vh]">
+      <img src="images/user-2.png" class="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full object-cover mb-4 sm:mb-6" alt="User 2" />
+      <h1 class="text-white font-bold text-2xl sm:text-3xl md:text-4xl lg:text-6xl mb-1 sm:mb-2">John Doe</h1>
+      <p class="text-gray-200 text-sm sm:text-base md:text-xl mb-2 sm:mb-4">Senior Attorney</p>
+      <p class="text-gray-100 max-w-md sm:max-w-lg md:max-w-xl px-2 sm:px-4 md:px-0 text-sm sm:text-base md:text-lg">
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+      </p>
+      <div class="absolute left-0 right-0 top-1/2 flex justify-between transform -translate-y-1/2 z-20 px-5">
+        <a href="#slide1" class="btn btn-circle bg-bike-primary text-white border-0 hover:bg-orange-500">❮</a>
+        <a href="#slide3" class="btn btn-circle bg-bike-primary text-white border-0 hover:bg-orange-500">❯</a>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div id="slide3" class="carousel-item w-full flex flex-col items-center justify-center text-center min-h-[60vh] md:min-h-[70vh]">
+      <img src="images/user-3.png" class="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full object-cover mb-4 sm:mb-6" alt="User 3" />
+      <h1 class="text-white font-bold text-2xl sm:text-3xl md:text-4xl lg:text-6xl mb-1 sm:mb-2">Jane Smith</h1>
+      <p class="text-gray-200 text-sm sm:text-base md:text-xl mb-2 sm:mb-4">Legal Consultant</p>
+      <p class="text-gray-100 max-w-md sm:max-w-lg md:max-w-xl px-2 sm:px-4 md:px-0 text-sm sm:text-base md:text-lg">
+        It has survived not only five centuries, but also the leap into electronic typesetting.
+      </p>
+      <div class="absolute left-0 right-0 top-1/2 flex justify-between transform -translate-y-1/2 z-20 px-5">
+        <a href="#slide2" class="btn btn-circle bg-bike-primary text-white border-0 hover:bg-orange-500">❮</a>
+        <a href="#slide1" class="btn btn-circle bg-bike-primary text-white border-0 hover:bg-orange-500">❯</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Frequently Asked Any Questions section-->
+
+<section class="my-16 px-4 sm:px-8 lg:px-24">
+  <!-- FAQ Section -->
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-center mt-8">Frequently Asked Any Questions</h1>
+  <p class="text-center text-sm sm:text-base text-gray-600 mt-3 mb-10 px-2 sm:px-0">
+    There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+  </p>
+
+  <div class="flex flex-col lg:flex-row gap-8">
+    <!-- FAQ Accordion (Left) -->
+    <div class="w-full lg:w-1/2 space-y-4">
+      <!-- Q1 -->
+      <div class="collapse collapse-arrow border border-blue-300 rounded-lg">
+       <label>
+  <input type="checkbox" /> I agree to the terms
+</label>
+        <div class="collapse-title text-base sm:text-lg lg:text-xl font-medium">
+          1. Are application fee waivers available?
+        </div>
+        <div class="collapse-content text-sm sm:text-base">
+          <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.</p>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="collapse collapse-arrow border border-blue-300 rounded-lg">
+       <label>
+  <input type="checkbox" /> I agree to the terms
+</label>
+        <div class="collapse-title text-base sm:text-lg lg:text-xl font-medium">
+          2. Are application fee waivers available?
+        </div>
+        <div class="collapse-content text-sm sm:text-base">
+          <p>Yes, some institutions offer application fee waivers based on financial need or eligibility criteria.</p>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="collapse collapse-arrow border border-blue-300 rounded-lg">
+       <label>
+  <input type="checkbox" /> I agree to the terms
+</label>
+        <div class="collapse-title text-base sm:text-lg lg:text-xl font-medium">
+          3. Are application fee waivers available?
+        </div>
+        <div class="collapse-content text-sm sm:text-base">
+          <p>Yes. Some institutions provide application fee waivers for eligible applicants. ✅</p>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="collapse collapse-arrow border border-blue-300 rounded-lg">
+     <label>
+  <input type="checkbox" /> I agree to the terms
+</label>
+        <div class="collapse-title text-base sm:text-lg lg:text-xl font-medium">
+          4. Are application fee waivers available?
+        </div>
+        <div class="collapse-content text-sm sm:text-base">
+          <p>Yes, application fee waivers are available for eligible applicants, usually based on financial need or specific criteria. ✅</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Image (Right) -->
+    <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+      <img src="images/faq.png" class="w-full max-w-sm rounded-lg shadow-2xl" alt="FAQ" />
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="my-16 px-4 sm:px-8 lg:px-24">
+  <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif text-center mb-4">Contact With Us</h2>
+  <p class="text-center text-sm sm:text-base text-gray-600 mb-12 px-2 sm:px-0">
+    There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.
+  </p>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+    <!-- Left: Contact Info -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-8">
+      <!-- Address -->
+      <div class="flex flex-col items-center text-center space-y-2">
+        <i class="fa-solid fa-location-dot text-4xl text-bike-primary"></i>
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-serif">Address</h3>
+        <p>A108 Adam Street,<br>New York, NY 535022</p>
+      </div>
+
+      <!-- Email -->
+      <div class="flex flex-col items-center text-center space-y-2">
+        <i class="fa-solid fa-envelope text-4xl text-bike-primary"></i>
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-serif">Email Us</h3>
+        <p>info@gmail.com</p>
+        <p>support@gmail.com</p>
+      </div>
+
+      <!-- Call -->
+      <div class="flex flex-col items-center text-center space-y-2">
+        <i class="fa-solid fa-phone-volume text-4xl text-bike-primary"></i>
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-serif">Call Us</h3>
+        <p>+88 01750 00 00 00</p>
+        <p>+88 01750 00 00 01</p>
+      </div>
+
+      <!-- Working Hours -->
+      <div class="flex flex-col items-center text-center space-y-2">
+        <i class="fa-solid fa-clock text-4xl text-bike-primary"></i>
+        <h3 class="text-xl sm:text-2xl md:text-3xl font-serif">Working Hours</h3>
+        <p>Mon-Fri: 9AM to 5PM</p>
+        <p>Sunday: 9AM to 1 PM</p>
+      </div>
+    </div>
+
+    <!-- Right: Contact Form -->
+    <div class="grid grid-cols-1 gap-4">
+      <input type="text" placeholder="Your Name" class="input input-bordered w-full" />
+      <input type="email" placeholder="Your Email" class="input input-bordered w-full" />
+      <input type="text" placeholder="Subject" class="input input-bordered w-full" />
+      <textarea placeholder="Your Message" class="textarea textarea-bordered w-full"></textarea>
+      <button class="btn bg-btn-primary w-full">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- contact closed -->
+
+  <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 grid lg:grid-cols-4 grid-cols-1">
+  <nav>
+     <div class="flex items-center gap-2">
+        <img src="images/logo.png" alt="Logo" class="">
+    
+      </div>
+    <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+  </nav>
+  <nav>
+    <h6 class="footer-title">useful Link</h6>
+    <a class="link link-hover">Homes</a>
+    <a class="link link-hover">About Us</a>
+    <a class="link link-hover">Cases</a>
+    <a class="link link-hover">Blog</a>
+     <a class="link link-hover">Contact Us</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Contact Now</h6>
+    <p>555 4th 5t NW, Washington
+DC 20530, United States</p>
+
+    <a class="link link-hover">+88 01750 000 000</a>
+    <a class="link link-hover"> +88 01750 000 000</a>
+    <a class="link link-hover">info@gmail.com</a>
+    <a class="link link-hover">info@gmail.com</a>
+  </nav>
+  <nav>
+    <h1> Subscribe</h1>
+    <p>Subscribe for our latest & Articles. We Won’t Give You Spam Mails</p>
+     <button class="btn bg-white px-8 w-[300px]"> Email Address <i class="fa-solid fa-arrow-right bg-btn-primary"></i></button>
+  </nav>
+</footer>
+
+ 
+
+   </Main>
+</body>
+</html>
